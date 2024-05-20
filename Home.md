@@ -1,5 +1,4 @@
-# Academic Publishing and Research Ethics
-
+# Research Publication and Ethics Questions
 ## Index
 
 1. [Define scientific misconduct and provide examples.](#question-1)
