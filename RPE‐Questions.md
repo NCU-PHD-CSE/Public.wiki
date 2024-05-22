@@ -246,24 +246,41 @@ By leveraging citation reports, researchers, institutions, funding agencies, and
 ### Explain the concept of SNIP (Source Normalized Impact per Paper) and its significance in journal evaluation.
 
 *Answer:*
-SNIP (Source Normalized Impact per Paper) is a bibliometric indicator developed by Scopus that measures the citation impact of scholarly journals while accounting for differences in citation practices across disciplines, subject areas, and publication types. SNIP is calculated by dividing the journal's citation count in a particular year by the citation potential of the subject field it covers, normalized to the average citation potential of all journals indexed in Scopus. The formula for calculating SNIP is as follows:
 
-\[
-\text{SNIP} = \frac{\text{Citations in Year X to Journal Content in Years X-1 and X-2}}{\text{Citation Potential in Journal's Subject Field}}
-\]
+### What is SNIP?
+- **SNIP** measures how often articles from a journal are cited, considering the typical citation rates in its academic field.
 
-SNIP differs from other journal metrics like impact factor or SCImago Journal Rank (SJR) in that it considers the citation impact of the specific subject field or research domain in which the journal operates. SNIP's significance in journal evaluation includes:
+### Why Use SNIP?
+- Different fields cite articles at different rates. For example, medical research papers might get cited more often than math papers because of the nature of the fields.
+- SNIP helps compare journals from different fields more fairly.
 
-- **Field normalization:** SNIP normalizes citation counts by the citation potential of the subject field, enabling fair and equitable comparisons of citation impact across different disciplines, subfields, or subject areas.
-- **Subject specificity:** SNIP accounts for variations in citation practices, citation habits, and citation rates among different research fields, reflecting the relative importance and influence of journals within their specific domains.
-- **Discipline-specific assessment:** SNIP provides discipline-specific indicators of journal quality, influence, and prestige, allowing researchers, librarians, institutions, and publishers to evaluate journals within the context of their respective subject fields.
-- **Journal ranking:** SNIP can be used to rank journals
+### Example to Illustrate SNIP
 
-within a subject area or category based on their normalized citation impact per paper, helping researchers identify top journals for publishing their work or staying updated on developments in their field.
-- **Quality assessment:** SNIP serves as a complementary metric to other journal indicators like impact factor or SJR, providing a more comprehensive and nuanced evaluation of journal quality, visibility, and influence.
-- **Evaluation benchmark:** SNIP can be used as a benchmark or reference point for comparing the citation impact of individual journals or groups of journals within the same subject field or research domain, informing decisions about where to publish or subscribe.
+Imagine we have two journals:
+1. **Journal A**: Publishes articles in the field of medicine.
+2. **Journal B**: Publishes articles in the field of mathematics.
 
-By accounting for disciplinary differences in citation behavior and impact, SNIP offers a more accurate and context-sensitive measure of journal citation impact, facilitating fair, robust, and informed journal evaluation and selection in academic publishing.
+#### Without SNIP:
+- Journal A’s articles get cited 10 times on average.
+- Journal B’s articles get cited 5 times on average.
+- It looks like Journal A is more impactful because it has more citations.
+
+#### With SNIP:
+1. **Field Norms**:
+   - In medicine, the average number of citations per article might be 15.
+   - In mathematics, the average number of citations per article might be 3.
+
+2. **SNIP Calculation**:
+   - For Journal A (Medicine): Citations (10) / Average field citations (15) = 10/15 = 0.67
+   - For Journal B (Mathematics): Citations (5) / Average field citations (3) = 5/3 = 1.67
+
+#### Interpreting SNIP:
+- **Journal A (SNIP = 0.67)**: Even though it gets 10 citations per article, this is less impressive because the average in medicine is 15. So, it’s below average for its field.
+- **Journal B (SNIP = 1.67)**: Getting 5 citations per article is very good in mathematics, where the average is 3. So, it’s well above average for its field.
+
+### Conclusion
+- **SNIP shows that Journal B is more impactful in its field (mathematics) than Journal A is in its field (medicine), despite having fewer citations overall.**
+- SNIP helps us understand the true impact of journals by considering the typical citation practices of their specific fields.
 
 ## Question 16
 ### What is SJR (SCImago Journal Rank), and how does it differ from other journal metrics?
