@@ -286,15 +286,65 @@ Imagine we have two journals:
 ### What is SJR (SCImago Journal Rank), and how does it differ from other journal metrics?
 
 *Answer:*
-SJR (SCImago Journal Rank) is a bibliometric indicator developed by SCImago Lab that measures the scientific influence, visibility, and prestige of scholarly journals based on citation data from the Scopus database. SJR is calculated using an algorithm that considers both the number of citations received by a journal and the importance or prestige of the citing journals. The main features of SJR include:
+### What is SJR (SCImago Journal Rank)?
 
-- **Citation weighting:** SJR assigns greater weight to citations from highly cited journals and downweights citations from less influential sources, resulting in a more nuanced and context-sensitive measure of journal impact.
-- **Citation normalization:** SJR normalizes citation counts by accounting for differences in citation practices across disciplines, subject areas, and publication types, ensuring fair and equitable comparisons of journal impact.
-- **Time window:** SJR considers citations received by a journal within a three-year window, with more recent citations weighted more heavily than older ones, reflecting the timeliness and currency of research impact.
-- **Algorithmic transparency:** SJR provides transparency about its calculation methodology and underlying algorithm, allowing users to understand how journal rankings are determined and how citation impact is measured.
-- **Journal ranking:** SJR ranks journals within subject categories or fields based on their SCImago Journal Rank indicator, enabling researchers to identify top journals for publishing their work or assessing journal quality within specific research domains.
+SJR (SCImago Journal Rank) is a metric that measures the scientific influence of academic journals by considering the number of citations received by a journal's articles and the prestige of the journals from which such citations originate. It gives more weight to citations from highly influential journals.
 
-SJR differs from other journal metrics like impact factor or Source Normalized Impact per Paper (SNIP) in its citation weighting approach, normalization method, time window, and algorithmic transparency. While impact factor focuses on the average number of citations received by articles in a journal, SJR considers both the quantity and quality of citations, providing a more comprehensive and nuanced measure of journal influence and visibility.
+### How SJR is Calculated:
+
+1. **Citation Counting**: Count the number of citations received by articles published in the journal.
+2. **Journal Prestige Weighting**: Assign a weight to each citation based on the SJR of the citing journal. Citations from higher-ranked journals contribute more to the SJR score.
+3. **Field Normalization**: Adjust for differences in citation practices across different academic fields.
+
+### Example to Illustrate SJR Calculation:
+
+Let's say we have two journals, Journal A and Journal B, and we want to calculate their SJR.
+
+#### Citation Data:
+
+- **Journal A**: Received 10 citations from the following journals:
+  - 5 citations from Journal X (SJR: 2.0)
+  - 3 citations from Journal Y (SJR: 1.5)
+  - 2 citations from Journal Z (SJR: 1.0)
+
+- **Journal B**: Received 8 citations from the following journals:
+  - 4 citations from Journal X (SJR: 2.0)
+  - 2 citations from Journal Y (SJR: 1.5)
+  - 2 citations from Journal W (SJR: 0.5)
+
+#### Calculation Steps:
+
+1. **Weighting Citations**:
+   - **Journal A**:
+     - Citations from Journal X: 5 citations * 2.0 SJR = 10.0
+     - Citations from Journal Y: 3 citations * 1.5 SJR = 4.5
+     - Citations from Journal Z: 2 citations * 1.0 SJR = 2.0
+     - **Total Weighted Citations for Journal A** = 10.0 + 4.5 + 2.0 = 16.5
+
+   - **Journal B**:
+     - Citations from Journal X: 4 citations * 2.0 SJR = 8.0
+     - Citations from Journal Y: 2 citations * 1.5 SJR = 3.0
+     - Citations from Journal W: 2 citations * 0.5 SJR = 1.0
+     - **Total Weighted Citations for Journal B** = 8.0 + 3.0 + 1.0 = 12.0
+
+2. **Normalizing for Field Differences**:
+   - Assume both journals are in the same field for simplicity. If not, field normalization factors would be applied to adjust the scores accordingly.
+
+3. **SJR Score Calculation**:
+   - **Journal A** SJR = Total Weighted Citations = 16.5
+   - **Journal B** SJR = Total Weighted Citations = 12.0
+
+#### Interpreting the Results:
+
+- **Journal A (SJR = 16.5)**: This higher score indicates that Journal A is more influential, as it received citations from more prestigious journals.
+- **Journal B (SJR = 12.0)**: This lower score suggests that Journal B is less influential in comparison to Journal A.
+
+### Conclusion:
+
+- **SJR** provides a nuanced measure of journal impact by considering both the number and the prestige of citations.
+- This example shows that even if Journal B has fewer citations, those citations are weighted based on the prestige of the citing journals, leading to a comprehensive measure of its influence.
+
+By using SJR, researchers and institutions can better understand the relative importance of journals within their respective fields, beyond just raw citation counts.
 
 ## Question 17
 ### Define IPP (Impact per Publication) and discuss its utility in assessing research impact.
