@@ -225,6 +225,25 @@ Citation databases and impact factor databases are two types of bibliographic da
 
 and comparison, identifying top journals in a field, assessing journal prestige and quality, and making informed decisions about where to publish or subscribe.
 
+
+1. **Citation Databases**:
+   - Imagine you have a big library that collects all the books ever written. A citation database is like that, but for academic papers.
+   - It's a huge collection of research papers, articles, and studies from all over the world.
+   - Just like you can search for a book in a library catalog, in a citation database like Google Scholar, you can search for specific research papers, authors, or topics.
+   - These databases also show you who has cited a particular paper, helping researchers see how influential their work is and how it's being used by others.
+
+   **Example**: Let's say you're studying climate change. You can use a citation database to find all the latest research papers on climate change, see who wrote them, and even find other papers that talk about or reference those papers.
+
+2. **Impact Factor Databases**:
+   - Now, let's focus on journals—the places where researchers publish their papers. Impact factor databases are like scoreboards for these journals.
+   - They measure how important or prestigious a journal is by looking at how often the papers published in that journal are cited by other researchers.
+   - For example, a journal with a high impact factor means that the papers it publishes are often referenced by other researchers. It's like saying, "Hey, this journal is really respected in the scientific community!"
+
+   **Example**: Think of it like a popularity contest for journals. If a journal has a high impact factor, it's like being the most popular kid in school. Everyone wants to be friends with them (or, in this case, publish their papers in that journal).
+
+So, in simple terms, citation databases help you find and explore research papers, while impact factor databases help you understand how important or respected different academic journals are within the scientific community. Both are essential tools for researchers to navigate the vast world of academic knowledge.
+
+
 ## Question 13
 ### Define impact factor of journals and discuss its relevance in evaluating research quality.
 
