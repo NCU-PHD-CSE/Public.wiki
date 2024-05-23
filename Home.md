@@ -194,7 +194,6 @@ By indexing and curating scholarly literature, indexing databases contribute to 
 ### Explain the difference between citation databases and impact factor databases.
 
 *Answer:*
-Sure! Let's break down the differences between citation databases and impact factor databases using simple examples.
 
 ### Citation Databases
 A **citation database** is a collection of academic papers and the references they include. These databases track how often a particular paper or author is cited by other researchers. Essentially, they show the network of how research is interconnected.
