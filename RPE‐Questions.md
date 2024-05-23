@@ -139,15 +139,38 @@ By embracing open access publishing, researchers can maximize the impact and rea
 ### Explain the role of SHERPA/RoMEO as an online resource to check publisher copyright and self-archiving policies.
 
 *Answer:*
-SHERPA/RoMEO is an online resource that provides information about publisher copyright policies and self-archiving permissions for academic journals. Its primary role is to help researchers understand what rights they retain as authors and what permissions they have to deposit their research outputs, such as preprints, postprints, or publisher versions, in institutional or subject repositories. SHERPA/RoMEO uses a color-coded system to classify publishers' copyright policies:
+ Think of SHERPA/RoMEO like a helpful guide for researchers who want to know what they can do with their research papers after they've been published.
 
-- **Green:** Publishers allow authors to archive preprints and postprints (or publisher versions) in repositories without embargo or restrictions.
-- **Blue:** Publishers allow archiving under specific conditions, such as after a specified embargo period or with certain licensing requirements.
-- **Yellow:** Publishers permit self-archiving of preprints or postprints, but with significant restrictions or conditions.
-- **White:** Publishers do not formally support self-archiving, or their policies are unclear or unknown.
+Imagine you're a researcher who just finished a study and got it published in a journal. Now, you want to share your work with others, maybe on your website or a research database. But wait, can you do that? Will the journal allow it?
 
-Researchers can use SHERPA/RoMEO to check the copyright and self-archiving policies of specific journals before submitting their manuscripts or depositing their research outputs in repositories, ensuring compliance with publishers' requirements and maximizing the visibility and accessibility of their work.
+Here's where SHERPA/RoMEO comes in. It's like a big database that collects information about different journals' copyright and self-archiving policies. Self-archiving means putting your paper in an online repository, like your university's website.
 
+So, you go to SHERPA/RoMEO, type in the name of the journal your paper was published in, and it tells you what you're allowed to do. For example, it might say you can put a pre-print (an early version of your paper) on your website but not the final published version. Or it might say you can't share it at all, which means you have to be careful.
+
+In simple words, SHERPA/RoMEO helps researchers avoid breaking any copyright rules by telling them what they're allowed to do with their papers after they're published. It's like a friendly guide that keeps you out of trouble!
+
+SHERPA/RoMEO uses a color-coding system to make it easy for researchers to understand what they can do with their papers based on the journal's policies. Let's break it down:
+
+1. **Green**: Green means "go ahead!" If a journal is marked green in SHERPA/RoMEO, it usually means you have the green light to archive your paper. You can typically share different versions of your paper, like pre-prints or post-prints, without worrying too much about copyright issues.
+
+2. **Blue**: Blue means "caution." Journals marked blue might have some restrictions on what you can share and where you can share it. Maybe you can put a pre-print on your personal website but not the final published version. It's a sign to double-check the journal's policies and be careful.
+
+3. **Yellow**: Yellow means "be careful!" If a journal is marked yellow, it often means there are significant restrictions on sharing your paper. You might only be allowed to share certain versions, or you might need to get special permission from the journal or pay a fee. It's a warning to proceed with caution and maybe even consider other publishing options.
+
+While SHERPA/RoMEO primarily uses three colors—green, blue, and yellow—to indicate the permissions and restrictions regarding self-archiving and copyright policies of different journals, there's also a "white" color code, though it's not as common:
+
+4. **White**: The "white" color code in SHERPA/RoMEO usually indicates that information about the journal's policies is not available or hasn't been verified yet. It's like a blank slate where the policies haven't been assessed or recorded. This lack of information can mean that you need to do some extra research or directly contact the journal to find out their policies regarding self-archiving and copyright.
+
+So, if you encounter a journal marked as "white" in SHERPA/RoMEO, it's a signal that you might need to do a bit more legwork to understand what you can and can't do with your paper in terms of sharing and archiving. It's a reminder to be thorough and diligent in ensuring you comply with any copyright or self-archiving rules.
+
+So, when you see these colors in SHERPA/RoMEO, think of them like traffic lights:
+
+- Green: Go ahead and share your paper freely!
+- Blue: Proceed with caution and check the journal's policies.
+- Yellow: Stop and think carefully before sharing, as there might be strict rules or limitations.
+- WHite : Not much information availble.
+
+By using these color codes, SHERPA/RoMEO makes it easier for researchers to understand their rights and avoid any copyright issues when sharing their work.
 ## Question 9
 ### Describe the software developed by SPPU to identify predatory publications and its utility for researchers.
 
