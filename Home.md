@@ -194,13 +194,35 @@ By indexing and curating scholarly literature, indexing databases contribute to 
 ### Explain the difference between citation databases and impact factor databases.
 
 *Answer:*
-Citation databases and impact factor databases are two types of bibliographic databases commonly used in academic publishing and research evaluation. They serve different purposes and focus on different aspects of scholarly communication:
+Citation Databases
+A citation database is a collection of academic papers and the references they include. These databases track how often a particular paper or author is cited by other researchers. Essentially, they show the network of how research is interconnected.
 
-- **Citation databases:** Citation databases compile bibliographic records of scholarly publications, including journal articles, conference proceedings, books, patents, and other scholarly outputs, along with citation data such as references cited and citing articles. Examples of citation databases include Scopus, Web of Science, Google Scholar, and PubMed. Citation databases are primarily used for literature search, citation analysis, citation tracking, author identification, co-citation analysis, and bibliometric studies.
+Example:
+Imagine you are writing a research paper on climate change. You find an important paper written by Dr. Green in 2010. A citation database, like Google Scholar or Scopus, will show you all the other papers that have cited Dr. Green's 2010 paper. It helps you see how influential Dr. Green's work is and how it has contributed to other studies over the years.
 
-- **Impact factor databases:** Impact factor databases provide metrics and indicators that measure the influence, visibility, and citation impact of scholarly journals within a particular field or discipline over a specified period. The most well-known impact factor database is Journal Citation Reports (JCR), which calculates the impact factor for journals indexed in the Web of Science database. Impact factor databases are primarily used for journal evaluation
+Impact Factor Databases
+An impact factor database measures the average number of citations received by articles published in a specific journal over a certain period. The impact factor is often used to gauge the importance or quality of a journal.
 
-and comparison, identifying top journals in a field, assessing journal prestige and quality, and making informed decisions about where to publish or subscribe.
+Example:
+Let's say you are deciding where to publish your research paper on climate change. You have two journals in mind: Journal A and Journal B. You check an impact factor database, like the Journal Citation Reports (JCR).
+
+Journal A has an impact factor of 4.5, which means, on average, articles in Journal A were cited 4.5 times each in the past two years.
+Journal B has an impact factor of 2.0, meaning its articles were cited 2.0 times on average in the same period.
+From this, you might conclude that publishing in Journal A could give your paper more visibility and recognition because it's generally more cited.
+
+Key Differences
+Purpose:
+
+Citation Databases: Help you track how often individual papers or authors are cited.
+Impact Factor Databases: Help you evaluate the overall influence of journals based on citation averages.
+Usage:
+
+Citation Databases: Useful for finding related research and understanding the influence of specific papers or researchers.
+Impact Factor Databases: Useful for deciding where to publish and assessing the prestige of journals.
+Examples:
+
+Citation Databases: Google Scholar, Scopus, Web of Science.
+Impact Factor Databases: Journal Citation Reports (JCR), provided by Clarivate.
 
 ## Question 13
 ### Define impact factor of journals and discuss its relevance in evaluating research quality.
