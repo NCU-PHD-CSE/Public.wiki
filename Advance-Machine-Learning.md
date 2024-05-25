@@ -1,4 +1,22 @@
 
+
+[02 K-means Applications.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441717/02.K-means.Applications.pdf)
+
+[03 Choosing Cluster Size-1.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441919/03.Choosing.Cluster.Size-1.pdf)
+
+[04_silhouttee.pptx](https://github.com/NCU-PHD-CSE/Public/files/15441920/04_silhouttee.pptx)
+
+[k-means_final.pptx](https://github.com/NCU-PHD-CSE/Public/files/15441924/k-means_final.pptx)
+
+[clustering dbscan.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441922/clustering.dbscan.pdf)
+
+[L3_Introduction_clusteringNCU.pptx](https://github.com/NCU-PHD-CSE/Public/files/15441926/L3_Introduction_clusteringNCU.pptx)
+
+[L5_Hierarchical_clusteringNCU.pptx](https://github.com/NCU-PHD-CSE/Public/files/15441940/L5_Hierarchical_clusteringNCU.pptx)
+
+[L8_DB Scan.pptx](https://github.com/NCU-PHD-CSE/Public/files/15441941/L8_DB.Scan.pptx)
+
+[Numericals_clustering.docx](https://github.com/NCU-PHD-CSE/Public/files/15441942/Numericals_clustering.docx)
 ## Index
 
 1. [K-Means Clustering](#topic-1)
@@ -9,7 +27,6 @@
 ### K-Means
 [Video ](https://www.youtube.com/watch?v=2PHC4djQlsA)
 
-[02 K-means Applications.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441717/02.K-means.Applications.pdf)
 
 
 K-means clustering is a popular algorithm used to group similar items into clusters. Here’s a simple explanation:
