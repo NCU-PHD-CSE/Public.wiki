@@ -44,3 +44,12 @@ By following these steps, you end up with 3 groups of fruits where each group ha
 
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/54a62d57-b452-440c-82b6-04c5a366a1e3)
 
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/b72735f7-80d9-407a-a4a5-0581a7a71f35)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/f64a7e08-1da0-4cce-8f1c-2193235f09d0)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/9beea0e1-9596-40ed-9f5f-8ceb98e14216)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/4e7151f8-3a2a-4e92-a1f6-3a3a292086c7)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/86ded410-7ab8-46c6-bb7b-c7236093dfdd)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/6d92623a-2cc8-4b9d-8912-2c6af4e66a77)
+
