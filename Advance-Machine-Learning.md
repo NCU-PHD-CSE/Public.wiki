@@ -1,8 +1,8 @@
 
 ## Index
 
-1. [K-Means](#topic-1)
-
+1. [K-Means Clustering](#topic-1)
+2. [Hierarchical Clustering ](#topic-2)
 ---
 
 ## Topic 1
@@ -59,4 +59,90 @@ By following these steps, you end up with 3 groups of fruits where each group ha
 <img width="754" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/fecfe935-399b-4ecb-9940-93c152fbda27">
 
 
+## Topic 2
+### Hierarchical Clustering
+Hierarchical clustering is another popular method for clustering data, which builds a hierarchy of clusters. There are two main types: **agglomerative** (bottom-up) and **divisive** (top-down). We'll focus on agglomerative clustering, which is more commonly used.
+
+### Agglomerative Hierarchical Clustering
+
+**Goal**: To create a tree of clusters, known as a dendrogram, which shows the hierarchical relationships between clusters.
+
+#### Steps:
+
+1. **Start with Individual Points**: Treat each data point as its own cluster.
+2. **Merge Clusters**: Find the two closest clusters and merge them into one cluster.
+3. **Repeat**: Continue merging the closest clusters until all points are in a single cluster.
+
+### Example with Numerical Data
+
+Let's go through an example using the same data points from the K-means example:
+
+- A (1, 1)
+- B (1.5, 2)
+- C (3, 4)
+- D (5, 7)
+- E (3.5, 5)
+- F (4.5, 5)
+
+### Step-by-Step Process
+
+#### Step 1: Start with Individual Clusters
+Initially, each point is its own cluster:
+
+- Cluster 1: A (1, 1)
+- Cluster 2: B (1.5, 2)
+- Cluster 3: C (3, 4)
+- Cluster 4: D (5, 7)
+- Cluster 5: E (3.5, 5)
+- Cluster 6: F (4.5, 5)
+
+#### Step 2: Calculate Distances
+Calculate the distances between all pairs of clusters. We'll use Euclidean distance for simplicity.
+
+- Distance between A and B: \( \sqrt{(1-1.5)^2 + (1-2)^2} = \sqrt{0.25 + 1} = \sqrt{1.25} \approx 1.12 \)
+- Distance between A and C: \( \sqrt{(1-3)^2 + (1-4)^2} = \sqrt{4 + 9} = \sqrt{13} \approx 3.61 \)
+- Distance between A and D: \( \sqrt{(1-5)^2 + (1-7)^2} = \sqrt{16 + 36} = \sqrt{52} \approx 7.21 \)
+- And so on...
+
+#### Step 3: Merge Closest Clusters
+The closest clusters are A and B (distance 1.12). Merge them:
+
+- New Cluster 1: {A, B} with centroid at \(( \frac{1+1.5}{2}, \frac{1+2}{2} ) = (1.25, 1.5)\)
+
+#### Step 4: Recalculate Distances
+Recalculate distances between the new cluster and all remaining clusters:
+
+- Distance between {A, B} and C: \( \sqrt{(1.25-3)^2 + (1.5-4)^2} = \sqrt{3.0625 + 6.25} = \sqrt{9.3125} \approx 3.05 \)
+- Distance between {A, B} and D: \( \sqrt{(1.25-5)^2 + (1.5-7)^2} = \sqrt{14.0625 + 30.25} = \sqrt{44.3125} \approx 6.66 \)
+- And so on...
+
+#### Step 5: Merge Next Closest Clusters
+The next closest clusters are {A, B} and C (distance 3.05). Merge them:
+
+- New Cluster 2: {A, B, C} with centroid at \( ( \frac{1+1.5+3}{3}, \frac{1+2+4}{3} ) = (1.83, 2.33)\)
+
+#### Step 6: Continue Merging
+Repeat this process until all points are merged into a single cluster.
+
+#### Final Clusters and Dendrogram
+
+After several iterations, you will have a hierarchy of clusters. The dendrogram will look something like this:
+
+```
+        __________ {A, B, C, D, E, F}
+       /          \
+    {A, B, C}   {D, E, F}
+     /    \       /   \
+ {A, B}   C   {E, F}   D
+  /   \           /   \
+ A     B         E     F
+```
+
+### Summary
+
+- **Agglomerative Hierarchical Clustering** starts with individual points and merges the closest pairs of clusters step-by-step.
+- The process continues until all points are in a single cluster.
+- The result is a dendrogram, which illustrates the hierarchical relationships between clusters, showing how clusters are nested within each other at various levels.
+
+This method is useful for understanding the structure of data and can help in visualizing the relationships between different data points.
 
