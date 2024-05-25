@@ -52,4 +52,5 @@ By following these steps, you end up with 3 groups of fruits where each group ha
 
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/86ded410-7ab8-46c6-bb7b-c7236093dfdd)
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/6d92623a-2cc8-4b9d-8912-2c6af4e66a77)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/debc84b0-c200-4625-9389-c9ed89d5eae6)
 
