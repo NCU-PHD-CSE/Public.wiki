@@ -8,6 +8,8 @@
 ## Topic 1
 ### K-Means
 [Video ](https://www.youtube.com/watch?v=2PHC4djQlsA)
+[02 K-means Applications.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441717/02.K-means.Applications.pdf)
+
 
 K-means clustering is a popular algorithm used to group similar items into clusters. Here’s a simple explanation:
 
