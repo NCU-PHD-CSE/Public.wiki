@@ -1,16 +1,14 @@
-## K Means Clustering
-### Video References
-https://www.youtube.com/watch?v=2PHC4djQlsA ( K Means)
 
 ## Index
 
 1. [K-Means](#topic-1)
-2. [What are redundant publications in the context of academic research? Why are they considered unethical?](#question-2)
 
 ---
 
 ## Topic 1
 ### K-Means
+[Video ](https://www.youtube.com/watch?v=2PHC4djQlsA)
+
 K-means clustering is a popular algorithm used to group similar items into clusters. Here’s a simple explanation:
 
 1. **Goal**: The goal of K-means clustering is to divide a set of items (like data points) into K groups (clusters) where each item belongs to the cluster with the nearest mean value.
