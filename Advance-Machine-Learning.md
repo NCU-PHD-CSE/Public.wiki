@@ -1,5 +1,5 @@
 
-[01 Numericals_clustering.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441955/01.Numericals_clustering.pdf)
+[01 Numericals_clustering 2.pdf](https://github.com/NCU-PHD-CSE/Public/files/15442206/01.Numericals_clustering.2.pdf)
 
 [02 K-means Applications.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441717/02.K-means.Applications.pdf)
 
