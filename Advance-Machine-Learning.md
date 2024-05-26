@@ -1,4 +1,12 @@
 
+## Index
+0. [References](#topic-0)
+1. [K-Means Clustering](#topic-1)
+2. [Hierarchical Clustering ](#topic-2)
+---
+
+## Topic 0
+### References
 [01 Numericals_clustering 2.pdf](https://github.com/NCU-PHD-CSE/Public/files/15442206/01.Numericals_clustering.2.pdf)
 
 [02 K-means Applications.pdf](https://github.com/NCU-PHD-CSE/Public/files/15441717/02.K-means.Applications.pdf)
@@ -18,11 +26,7 @@
 [L8_DB Scan.pptx](https://github.com/NCU-PHD-CSE/Public/files/15441941/L8_DB.Scan.pptx)
 
 [Numericals_clustering.docx](https://github.com/NCU-PHD-CSE/Public/files/15441942/Numericals_clustering.docx)
-## Index
 
-1. [K-Means Clustering](#topic-1)
-2. [Hierarchical Clustering ](#topic-2)
----
 
 ## Topic 1
 ### K-Means
