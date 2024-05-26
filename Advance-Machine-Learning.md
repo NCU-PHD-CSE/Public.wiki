@@ -291,7 +291,6 @@ https://youtu.be/-p354tQsKrs?si=IDXVYoOThqr_5NIe
 
 ## Topic 4
 ### Decision Tree Understanding
-Sure! Let's break down decision trees in simple terms with an example.
 
 ### What is a Decision Tree?
 
@@ -373,7 +372,7 @@ A decision tree uses a series of questions to split the data and make decisions.
 
 
 ### Decision Tree Numerical
-Sure! Let's solve a numerical example step-by-step using a decision tree. We'll use a simple dataset to predict whether a person will buy a computer based on three features: Age, Income, and Student status.
+Let's solve a numerical example step-by-step using a decision tree. We'll use a simple dataset to predict whether a person will buy a computer based on three features: Age, Income, and Student status.
 
 ### Step-by-Step Instructions
 
