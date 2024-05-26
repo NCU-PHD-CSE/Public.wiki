@@ -79,6 +79,10 @@ By following these steps, you end up with 3 groups of fruits where each group ha
 <img width="795" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/cb2ceeff-75f7-46e4-9723-1fbc76113155">
 <img width="754" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/fecfe935-399b-4ecb-9940-93c152fbda27">
 
+<img width="775" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9d5c4cd5-fde8-4161-abe9-f042dc3a3f48">
+<img width="752" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/e0b7d9ab-03ce-41f6-ba85-7d7e4f04db9b">
+
+
 
 ## Topic 2
 ### Hierarchical Clustering
@@ -166,4 +170,13 @@ After several iterations, you will have a hierarchy of clusters. The dendrogram 
 - The result is a dendrogram, which illustrates the hierarchical relationships between clusters, showing how clusters are nested within each other at various levels.
 
 This method is useful for understanding the structure of data and can help in visualizing the relationships between different data points.
+
+<img width="770" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/8cafd5c1-e852-47ad-a9f2-57f4b6077c7a">
+<img width="774" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/87b549e4-61a3-412c-8fc9-d6601f77a23e">
+<img width="788" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/5b882a35-40b0-4436-b2d7-203075ff18b0">
+<img width="781" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/c2f7039a-6b4c-4ac3-831f-d3ed66e310d6">
+<img width="768" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/c294d09f-47af-44b5-b815-83cbfdb9a2d1">
+<img width="778" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/ad8c4a7d-09bd-4535-bacc-5559a2b98a0a">
+<img width="767" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/08275a89-730c-4255-9104-610c98808732">
+<img width="776" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9db88047-764a-43a6-a260-d747c4674829">
 
