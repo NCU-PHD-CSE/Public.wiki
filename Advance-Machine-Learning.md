@@ -184,3 +184,4 @@ This method is useful for understanding the structure of data and can help in vi
 <img width="767" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/08275a89-730c-4255-9104-610c98808732">
 <img width="776" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9db88047-764a-43a6-a260-d747c4674829">
 
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/df6b11c6-1730-401b-89e5-48a83eb54e13)
