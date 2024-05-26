@@ -4,6 +4,7 @@
 1. [K-Means Clustering](#topic-1)
 2. [Hierarchical Clustering ](#topic-2)
 3. [DBScan Clustering ](#topic-3)
+4. [Decision Tree](#topic-4)
 ---
 
 ## Topic 0
@@ -288,5 +289,247 @@ https://youtu.be/-p354tQsKrs?si=IDXVYoOThqr_5NIe
 
 <img width="834" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/fb6e146d-ba07-4aef-b309-926c518e6f36">
 
+## Topic 4
+### Decision Tree Understanding
+Sure! Let's break down decision trees in simple terms with an example.
 
+### What is a Decision Tree?
+
+A decision tree is a model used in machine learning that helps make decisions by splitting data into branches based on certain criteria. It looks like a tree with nodes and branches, where:
+
+- **Nodes** represent decisions or tests based on the data.
+- **Branches** represent the outcomes of those decisions.
+- **Leaves** represent the final decision or classification.
+
+### How Does a Decision Tree Work?
+
+1. **Start at the Root**: Begin at the top of the tree (the root node).
+2. **Ask a Question**: At each node, ask a question based on one of the features (attributes) of the data.
+3. **Follow the Branch**: Based on the answer, follow the branch to the next node.
+4. **Repeat**: Continue this process until you reach a leaf node.
+5. **Make a Decision**: The leaf node gives you the final decision or classification.
+
+### Example
+
+Let's use a simple example of a decision tree to decide whether to play outside based on the weather.
+
+#### Data
+We have the following data points:
+
+| Weather   | Temperature | Play Outside |
+|-----------|-------------|--------------|
+| Sunny     | Hot         | No           |
+| Sunny     | Warm        | Yes          |
+| Rainy     | Cold        | No           |
+| Rainy     | Warm        | No           |
+| Overcast  | Cold        | Yes          |
+| Overcast  | Warm        | Yes          |
+
+### Step-by-Step Process
+
+#### Step 1: Choose the First Question
+We start by asking a question that splits the data into different groups. A good first question might be about the weather.
+
+#### Step 2: Split the Data
+We split the data based on the answer to the question "What is the weather?"
+
+- **Sunny**
+  - Hot: No
+  - Warm: Yes
+- **Rainy**
+  - Cold: No
+  - Warm: No
+- **Overcast**
+  - Cold: Yes
+  - Warm: Yes
+
+#### Step 3: Ask More Questions
+For each branch, we can ask another question. For the "Sunny" branch, we might ask about the temperature.
+
+#### Step 4: Create the Tree
+Based on the answers, we create the decision tree:
+
+```
+      Weather?
+     /     |     \
+Sunny   Rainy   Overcast
+ / \      |        |
+Hot Warm Cold     Cold/Warm
+ |   |     |         |
+No  Yes   No        Yes
+```
+
+### Explanation of the Tree
+
+- If the weather is **Sunny** and the temperature is **Hot**, the decision is **No** (don't play outside).
+- If the weather is **Sunny** and the temperature is **Warm**, the decision is **Yes** (play outside).
+- If the weather is **Rainy**, regardless of the temperature, the decision is **No**.
+- If the weather is **Overcast**, regardless of the temperature, the decision is **Yes**.
+
+### Summary
+
+A decision tree uses a series of questions to split the data and make decisions. Each node in the tree represents a question, and each leaf represents a final decision. Decision trees are intuitive and easy to interpret, making them useful for various decision-making tasks.
+
+
+
+### Decision Tree Numerical
+Sure! Let's solve a numerical example step-by-step using a decision tree. We'll use a simple dataset to predict whether a person will buy a computer based on three features: Age, Income, and Student status.
+
+### Step-by-Step Instructions
+
+#### Dataset
+
+| Age   | Income  | Student | Buys Computer |
+|-------|---------|---------|---------------|
+| <=30  | High    | No      | No            |
+| <=30  | High    | Yes     | No            |
+| 31-40 | High    | No      | Yes           |
+| >40   | Medium  | No      | Yes           |
+| >40   | Low     | Yes     | Yes           |
+| >40   | Low     | No      | No            |
+| 31-40 | Low     | Yes     | Yes           |
+| <=30  | Medium  | No      | No            |
+| <=30  | Low     | Yes     | Yes           |
+| >40   | Medium  | Yes     | Yes           |
+| <=30  | Medium  | Yes     | Yes           |
+| 31-40 | Medium  | No      | Yes           |
+
+### Step 1: Calculate the Entropy of the Target (Buys Computer)
+
+Entropy measures the impurity or randomness in the dataset. First, we need to calculate the entropy of the target attribute.
+
+- **Buys Computer (Yes)**: 7 out of 12
+- **Buys Computer (No)**: 5 out of 12
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/2b8ffddf-6fac-4305-9b37-b7ad7e3fc41b)
+
+\[ 
+Entropy(S) = - \left( \frac{7}{12} \log_2 \frac{7}{12} \right) - \left( \frac{5}{12} \log_2 \frac{5}{12} \right) \approx 0.979 
+\]
+
+### Step 2: Calculate the Entropy for Each Feature
+
+We'll calculate the entropy for each feature to decide the best attribute to split on.
+
+#### Feature: Age
+
+- **<=30**: 5 instances (2 Yes, 3 No)
+- **31-40**: 3 instances (3 Yes, 0 No)
+- **>40**: 4 instances (2 Yes, 2 No)
+
+Calculate the entropy for each subset:
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/c458ba81-bf79-45fd-84c4-a59fb117e309)
+
+Calculate the weighted average entropy for Age:
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/42a0f17f-4ead-43f8-8486-c285b598c9e5)
+
+
+
+#### Feature: Income
+
+- **High**: 4 instances (2 Yes, 2 No)
+- **Medium**: 4 instances (4 Yes, 0 No)
+- **Low**: 4 instances (3 Yes, 1 No)
+
+Calculate the entropy for each subset:
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/1440bf9d-b210-4292-b1eb-6eb315b3f8e5)
+
+Calculate the weighted average entropy for Income:
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/fc0ee362-3d00-4e97-a48b-77840eb1a376)
+
+#### Feature: Student
+
+- **Yes**: 6 instances (5 Yes, 1 No)
+- **No**: 6 instances (2 Yes, 4 No)
+
+Calculate the entropy for each subset:
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/a5e09a89-48bf-41b1-8355-4092053e05e7)
+
+Calculate the weighted average entropy for Student:
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/4a13f474-ea7a-46c7-9121-fed5827ea997)
+
+### Step 3: Choose the Best Feature to Split
+
+Compare the entropies calculated:
+
+- Entropy(Age) ≈ 0.696
+- Entropy(Income) ≈ 0.673
+- Entropy(Student) ≈ 0.784
+
+The feature with the lowest entropy is **Income**.
+
+### Step 4: Split the Data Based on Income
+
+Create branches based on Income:
+
+- **High**: 4 instances (2 Yes, 2 No)
+- **Medium**: 4 instances (4 Yes, 0 No)
+- **Low**: 4 instances (3 Yes, 1 No)
+
+```
+        Income?
+       /   |   \
+     High Medium Low
+    /       |       \
+Yes/No     Yes       Yes/No
+```
+
+### Step 5: Further Splitting
+
+#### Split "High" Branch
+For the "High" branch, we can use Age or Student. Let's choose Age for simplicity:
+
+- **<=30**: 2 instances (0 Yes, 2 No)
+- **31-40**: 1 instance (1 Yes, 0 No)
+- **>40**: 1 instance (1 Yes, 0 No)
+
+```
+        Age?
+       /  |  \
+   <=30 31-40 >40
+    No   Yes  Yes
+```
+
+#### Split "Low" Branch
+For the "Low" branch, we can use Age or Student. Let's choose Student:
+
+- **Yes**: 2 instances (2 Yes, 0 No)
+- **No**: 2 instances (1 Yes, 1 No)
+
+```
+        Student?
+       /      \
+      Yes      No
+     Yes     Yes/No
+```
+
+### Final Decision Tree
+
+Combining all splits, the final decision tree is:
+
+```
+             Income?
+       /      |         \
+    High   Medium      Low
+   /   |   \     |     /   \
+<=30 31-40 >40  Yes  Yes   Student?
+  |     |    |          |         /   \
+ No  Yes  Yes       Yes      Yes   Yes/No
+                            (Yes)
+                            (No)
+```
+
+### Summary
+
+1. **Calculate Entropy**: Find the entropy of the target attribute and each feature.
+2. **Choose Feature**: Select the feature with the lowest entropy to split on.
+3. **Split Data**: Divide the data based on the selected feature.
+4. **Repeat**: Continue splitting each branch until all branches lead to a clear decision.
+
+This process builds a decision tree that can be used to classify new data points by following the path from the root to the leaf nodes.
 
