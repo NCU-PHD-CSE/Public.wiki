@@ -278,3 +278,10 @@ DBSCAN is useful because it can find clusters of arbitrary shapes and is good at
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/953ce003-6ccb-4f3e-ba39-718ad3b40872)
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/a89cbfc9-8c8a-41a3-9301-920684f6ef50)
 
+### Numerical
+
+https://youtu.be/-p354tQsKrs?si=IDXVYoOThqr_5NIe
+
+
+
+
