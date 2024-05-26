@@ -266,3 +266,15 @@ C (2,3)      F (25,80)
 DBSCAN is useful because it can find clusters of arbitrary shapes and is good at identifying noise (outliers), which other algorithms like K-means might struggle with.
 
 <img width="777" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/7e08a144-224e-4807-a47d-e8d800367a78">
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/dabe10e8-614f-46d9-9d90-ed5221e87fae)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/35dd41b8-42e1-48f2-a1ba-08c93209e2e1)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/22c5204f-f085-43f9-8a86-7a086a4528f0)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/8a262147-77bf-45d9-acba-a3c83144db0d)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/8f5254b7-5225-4233-9510-706cb64c28d3)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/2b44a479-0ec5-4562-a4e7-cf467aea7094)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/dd85a619-d677-4b34-98ec-2adc68716123)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/e467b119-92e5-4d0e-be10-f9b5dc328f8b)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/953ce003-6ccb-4f3e-ba39-718ad3b40872)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/a89cbfc9-8c8a-41a3-9301-920684f6ef50)
+
