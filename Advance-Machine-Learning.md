@@ -3,6 +3,7 @@
 0. [References](#topic-0)
 1. [K-Means Clustering](#topic-1)
 2. [Hierarchical Clustering ](#topic-2)
+3. [DBScan Clustering ](#topic-3)
 ---
 
 ## Topic 0
