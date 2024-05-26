@@ -186,3 +186,81 @@ This method is useful for understanding the structure of data and can help in vi
 <img width="776" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9db88047-764a-43a6-a260-d747c4674829">
 
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/df6b11c6-1730-401b-89e5-48a83eb54e13)
+
+
+## Topic 3
+### DB Scan
+
+### What is DBSCAN?
+
+DBSCAN stands for **Density-Based Spatial Clustering of Applications with Noise**. It's a clustering algorithm that groups together points that are close to each other based on distance and density, and it can find clusters of varying shapes and sizes. Unlike K-means, it doesn't require you to specify the number of clusters in advance.
+
+### Key Concepts
+
+- **Core Point**: A point with at least a minimum number of neighboring points (within a specified distance).
+- **Border Point**: A point that has fewer neighbors than the minimum number but is within the distance of a core point.
+- **Noise Point**: A point that is neither a core point nor a border point; it's an outlier.
+
+### Parameters
+
+- **Epsilon (ε)**: The maximum distance between two points to consider them as neighbors.
+- **MinPts**: The minimum number of points required to form a dense region (a cluster).
+
+### Example
+
+Imagine we have the following data points on a 2D plane:
+
+- A (1, 2)
+- B (2, 2)
+- C (2, 3)
+- D (8, 7)
+- E (8, 8)
+- F (25, 80)
+
+Let's run DBSCAN with ε = 2 and MinPts = 2.
+
+### Step-by-Step Process
+
+#### Step 1: Identify Core Points
+
+- **A** has 2 neighbors within distance 2: B and C (so A is a core point).
+- **B** has 2 neighbors within distance 2: A and C (so B is a core point).
+- **C** has 2 neighbors within distance 2: A and B (so C is a core point).
+- **D** has 1 neighbor within distance 2: E (so D is not a core point).
+- **E** has 1 neighbor within distance 2: D (so E is not a core point).
+- **F** has no neighbors within distance 2 (so F is not a core point).
+
+#### Step 2: Form Clusters
+
+- Start with a core point, say A. All points within distance 2 of A are B and C. Since A, B, and C are all core points and they are close to each other, they form a cluster.
+- Move to the next core point that is not yet part of a cluster. In this case, B and C are already in the cluster with A, so there are no new core points to start a new cluster.
+
+#### Step 3: Identify Noise
+
+- Points D, E, and F are not core points and do not have enough neighbors to form their own clusters. They are considered noise or outliers.
+
+### Result
+
+After running DBSCAN, we have:
+
+- **Cluster 1**: {A, B, C}
+- **Noise**: {D, E, F}
+
+### Summary
+
+1. **Core Points** are identified based on ε and MinPts.
+2. **Clusters** are formed by connecting core points and their neighbors.
+3. **Noise Points** are points that don't belong to any cluster.
+
+### Visualization
+
+Here's how the clusters and noise points look:
+
+```
+Cluster 1:   Noise:
+A (1,2)      D (8,7)
+B (2,2)      E (8,8)
+C (2,3)      F (25,80)
+```
+
+DBSCAN is useful because it can find clusters of arbitrary shapes and is good at identifying noise (outliers), which other algorithms like K-means might struggle with.
