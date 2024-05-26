@@ -537,3 +537,5 @@ This process builds a decision tree that can be used to classify new data points
 <img width="778" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/d03910a6-4fd4-460e-8efd-e384bbae324e">
 <img width="788" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/891a6f56-40fd-429e-a4ce-51233f0692df">
 <img width="710" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/7aba8303-e143-4fc5-ace4-8afd514b1a81">
+<img width="575" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/31f3cf94-83e0-487d-92df-d8cdc90f8ec3">
+<img width="705" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/fc1aca09-5605-4095-affd-ae1a8c5edf8f">
