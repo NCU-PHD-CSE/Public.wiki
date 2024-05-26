@@ -264,3 +264,5 @@ C (2,3)      F (25,80)
 ```
 
 DBSCAN is useful because it can find clusters of arbitrary shapes and is good at identifying noise (outliers), which other algorithms like K-means might struggle with.
+
+<img width="777" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/7e08a144-224e-4807-a47d-e8d800367a78">
