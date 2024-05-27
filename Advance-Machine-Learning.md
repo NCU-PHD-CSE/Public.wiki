@@ -600,3 +600,19 @@ Here's a simple breakdown of how ensemble methods work:
 Imagine you want to predict whether it will rain tomorrow. You ask three different weather apps. Each app looks at different data (like historical weather, humidity, wind patterns) and gives you a prediction. Instead of trusting just one app, you decide to go with the majority vote: if two or more apps say it will rain, you take an umbrella. This is an ensemble method in action: combining multiple predictions to make a more informed decision.
 
 In summary, ensemble methods leverage the strengths of multiple models to improve overall performance, making them a powerful tool in the machine learning toolkit.
+
+Sure, here's a comparison between bagging and boosting in table format:
+
+| **Aspect**                  | **Bagging**                                               | **Boosting**                                               |
+|-----------------------------|-----------------------------------------------------------|------------------------------------------------------------|
+| **Training Process**        | Trains multiple models independently on random subsets of the data (with replacement) | Trains multiple models sequentially, each correcting the errors of the previous models |
+| **Model Independence**      | Models are trained independently                          | Models are trained dependently, each one influenced by the previous models |
+| **Combining Predictions**   | Averages predictions for regression or uses majority voting for classification | Uses a weighted sum of the predictions, with better-performing models having more influence |
+| **Primary Goal**            | Reduces variance by averaging out the noise from individual models | Reduces bias by focusing on and correcting the errors made by previous models |
+| **Typical Example**         | Random Forest                                             | AdaBoost, Gradient Boosting (e.g., XGBoost, LightGBM)       |
+| **Advantages**              | - Reduces overfitting<br>- Simple and parallelizable      | - Reduces bias<br>- Often achieves higher accuracy on complex datasets |
+| **Disadvantages**           | - Less effective on models with high bias<br>- Might not significantly improve weak models | - More prone to overfitting<br>- Sequential nature makes it harder to parallelize |
+| **Use Case**                | When you have high variance in your data and want to improve stability | When you need to boost the performance of weak models by reducing bias |
+| **Complexity**              | Generally simpler and easier to implement                 | More complex due to sequential training and weight adjustments |
+
+This table highlights the main differences and characteristics of bagging and boosting, providing a clear comparison between the two ensemble methods.
