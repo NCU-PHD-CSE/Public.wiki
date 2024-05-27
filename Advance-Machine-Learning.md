@@ -741,3 +741,15 @@ Here's a diagram that illustrates the concepts of feature selection and feature 
 - **Feature Selection**: This process selects a subset of relevant features from the original set. It uses techniques like filter methods, wrapper methods, and embedded methods to identify the most important features (shown as green circles).
 
 - **Feature Extraction**: This process transforms the original features into a new set of features, often with reduced dimensionality. Techniques include PCA, LDA, t-SNE, and autoencoders, which create new features that retain essential information from the original data (shown as red circles).
+
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/1f445f53-379d-42e0-b94a-fba754052948)
+
+https://youtu.be/YRCLmV4t9lI?si=SdbdqcAU-aDhXOPt
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/444da565-0e4d-4229-9209-c8734c0f611e)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/679c269d-04b5-492f-8ce4-ffdd9a5e1d36)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/bc76837d-f4b9-4f05-b09e-fca83acb5ca5)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/048ae488-fbdf-4ae2-a623-1e1e9053c03f)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/d068c947-fc9b-4af9-82a9-b67f5dda890b)
+
