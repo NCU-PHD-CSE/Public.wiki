@@ -664,3 +664,11 @@ Sure, here's a comparison between bagging and boosting in table format:
 
 
 <img width="760" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9f0c0a7f-fbed-4a8e-a32e-c3b2173fa0dd">
+
+Boasting
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/2b08a7f0-43e4-4191-8b93-2e9f5d234838)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/6a0b49eb-9986-4544-8d2b-1ab932db45bf)
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/6a0b49eb-9986-4544-8d2b-1ab932db45bf)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/2b08a7f0-43e4-4191-8b93-2e9f5d234838)
