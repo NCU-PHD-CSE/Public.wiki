@@ -12,6 +12,7 @@
     - [decisiontree (1).pptx](https://github.com/NCU-PHD-CSE/Public/files/15446488/decisiontree.1.pptx)
     - [decision_tree.pdf](https://github.com/NCU-PHD-CSE/Public/files/15446489/decision_tree.pdf)
 6. [Ensemble Method ](#topic-6)
+7. [Feature Selection and Feature Extraction ](#topic-7)
 ---
 
 ## Topic 0
@@ -674,3 +675,69 @@ Boasting
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/2b08a7f0-43e4-4191-8b93-2e9f5d234838)
 
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/ffb4749c-614f-4d23-8110-f1291c391605)
+
+
+## Topic 7
+### Feature Selction and Feature Extraction
+### Feature Selection and Feature Extraction in Machine Learning
+
+**Feature Selection** and **Feature Extraction** are two important techniques in machine learning used to improve model performance by reducing the number of input variables.
+
+### Feature Selection
+
+**Feature Selection** involves selecting a subset of relevant features (input variables) from the original set of features. The goal is to choose the most important features that contribute the most to the prediction task, thereby improving model performance, reducing overfitting, and decreasing training time.
+
+#### Methods of Feature Selection
+
+1. **Filter Methods**: Evaluate the relevance of each feature independently of the model and use statistical techniques to select features.
+   - **Examples**: Chi-square test, Information Gain, Correlation Coefficient.
+
+2. **Wrapper Methods**: Use a predictive model to evaluate the combination of features and select the best subset based on model performance.
+   - **Examples**: Recursive Feature Elimination (RFE), Forward Selection, Backward Elimination.
+
+3. **Embedded Methods**: Perform feature selection as part of the model training process. These methods are built into certain algorithms.
+   - **Examples**: Lasso Regression, Ridge Regression, Decision Tree-based methods (e.g., feature importance in Random Forest).
+
+### Feature Extraction
+
+**Feature Extraction** involves transforming the original features into a new set of features. This transformation typically reduces the dimensionality of the data while preserving as much information as possible. The new set of features are often linear or non-linear combinations of the original features.
+
+#### Methods of Feature Extraction
+
+1. **Principal Component Analysis (PCA)**: A linear technique that transforms the original features into a new set of uncorrelated features called principal components. These components are ordered by the amount of variance they capture from the data.
+   
+2. **Linear Discriminant Analysis (LDA)**: A linear technique used for dimensionality reduction while preserving as much class discriminatory information as possible. It's commonly used in classification tasks.
+
+3. **t-Distributed Stochastic Neighbor Embedding (t-SNE)**: A non-linear technique used for visualizing high-dimensional data by reducing it to two or three dimensions.
+
+4. **Autoencoders**: A type of neural network used to learn efficient representations of data, often for the purpose of dimensionality reduction. The network is trained to encode the input into a lower-dimensional space and then decode it back to the original input.
+
+### Key Differences
+
+| Aspect                 | Feature Selection                                        | Feature Extraction                                         |
+|------------------------|----------------------------------------------------------|------------------------------------------------------------|
+| **Definition**         | Selecting a subset of relevant features from the original set | Transforming original features into a new set of features  |
+| **Goal**               | Reduce the number of features by selecting the most important ones | Reduce dimensionality while preserving information         |
+| **Techniques**         | Filter, Wrapper, Embedded                                | PCA, LDA, t-SNE, Autoencoders                              |
+| **Result**             | A subset of the original features                        | A new set of features that are combinations or transformations of the original features |
+| **Model Dependency**   | Can be independent (Filter methods) or dependent (Wrapper methods) | Generally involves transforming data which is independent of the model |
+| **Usage**              | When you have many irrelevant features                   | When you need to reduce dimensionality and capture most of the variance |
+
+### Summary
+
+- **Feature Selection** helps in selecting the most relevant features from the original dataset, improving model interpretability and performance.
+- **Feature Extraction** transforms the original features into a new, often lower-dimensional, set of features that still retains the essential information from the original data.
+
+Both techniques aim to enhance model performance, reduce computational cost, and mitigate the risk of overfitting.
+
+
+Here's a diagram that illustrates the concepts of feature selection and feature extraction in machine learning:
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/c1d4e131-4f1b-4e41-8a02-f0d24b5e1763)
+
+
+- **Original Features**: These are the initial set of features or input variables in your dataset (shown as blue circles).
+
+- **Feature Selection**: This process selects a subset of relevant features from the original set. It uses techniques like filter methods, wrapper methods, and embedded methods to identify the most important features (shown as green circles).
+
+- **Feature Extraction**: This process transforms the original features into a new set of features, often with reduced dimensionality. Techniques include PCA, LDA, t-SNE, and autoencoders, which create new features that retain essential information from the original data (shown as red circles).
