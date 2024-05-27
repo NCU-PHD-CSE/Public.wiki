@@ -5,6 +5,7 @@
 2. [Hierarchical Clustering ](#topic-2)
 3. [DBScan Clustering ](#topic-3)
 4. [Decision Tree](#topic-4)
+5. [Decision Tree Numerical ](#topic-5)
     - [overfittin_decision_tree.pdf](https://github.com/NCU-PHD-CSE/Public/files/15446486/overfittin_decision_tree.pdf)
     - [decisiontree.pptx](https://github.com/NCU-PHD-CSE/Public/files/15446487/decisiontree.pptx)
     - [decisiontree (1).pptx](https://github.com/NCU-PHD-CSE/Public/files/15446488/decisiontree.1.pptx)
@@ -544,3 +545,18 @@ This process builds a decision tree that can be used to classify new data points
 <img width="710" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/7aba8303-e143-4fc5-ace4-8afd514b1a81">
 <img width="575" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/31f3cf94-83e0-487d-92df-d8cdc90f8ec3">
 <img width="705" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/fc1aca09-5605-4095-affd-ae1a8c5edf8f">
+
+## Topic 5
+### Decision Tree Numerical
+<img width="777" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/357e4bea-59a7-4537-a80e-e0045b9cb4ec">
+<img width="767" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/528852d9-bfe3-430e-8306-c65f216b86c6">
+<img width="784" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/a47a5a55-ee19-43d2-848e-c4d788f4851a">
+<img width="756" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/f6e870a8-03f3-4bb9-b466-f3f24b619a28">
+<img width="777" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/1f591bb2-fd0b-4165-ab9a-343625669f38">
+<img width="776" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/f087a514-bcad-4b00-b8aa-b6c2fbf81dde">
+<img width="786" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/3ddaf68e-6fe0-4de8-aa38-02e29d63d6ba">
+<img width="779" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/ba4aabc8-b8d3-4086-90ca-b02e70675a1e">
+<img width="771" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/e4935dc1-467d-4802-862f-cb2ed71594e5">
+<img width="782" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/c53b56a0-9748-4ed0-a00b-902a644b2a94">
+
+
