@@ -662,4 +662,5 @@ Sure, here's a comparison between bagging and boosting in table format:
 | **Use Case**                | When you have high variance in your data and want to improve stability | When you need to boost the performance of weak models by reducing bias |
 | **Complexity**              | Generally simpler and easier to implement                 | More complex due to sequential training and weight adjustments |
 
-This table highlights the main differences and characteristics of bagging and boosting, providing a clear comparison between the two ensemble methods.
+
+<img width="760" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9f0c0a7f-fbed-4a8e-a32e-c3b2173fa0dd">
