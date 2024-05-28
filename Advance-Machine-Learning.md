@@ -13,6 +13,7 @@
     - [decision_tree.pdf](https://github.com/NCU-PHD-CSE/Public/files/15446489/decision_tree.pdf)
 6. [Ensemble Method ](#topic-6)
 7. [Feature Selection and Feature Extraction ](#topic-7)
+8. [Entropy, Information Gain, Gini Index and Splitting attribute ](#topic-8)
 ---
 
 ## Topic 0
