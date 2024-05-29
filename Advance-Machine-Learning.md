@@ -853,4 +853,6 @@ Here are the key assumptions of linear regression.
 - **Example:** If you plot the errors from your predictions, they should form a bell-shaped curve.
 
 
+<img width="610" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/7a256739-8fe2-4a01-9632-fcdce9ceea31">
+<img width="580" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/5d5d8480-7f2b-4fa8-9f28-902b6663ed20">
 
