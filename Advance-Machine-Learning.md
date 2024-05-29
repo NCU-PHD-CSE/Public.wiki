@@ -16,7 +16,7 @@
 8. [Entropy, Information Gain, Gini Index and Splitting attribute ](#topic-8)
 9. [Data Normalization and Scaling Techniques ](#topic-9)
 10. [Linear Regression Assumption](#topic-10)
-11. [R squared and Adjusted R Squared](#topic-10)
+11. [R squared and Adjusted R Squared](#topic-11)
 
 ---
 
@@ -904,3 +904,48 @@ By looking at both R-squared and Adjusted R-squared, you can get a better unders
 <img width="793" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/af6d73f1-3861-452f-919f-d0e9d25b62ad">
 
 <img width="779" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/924d40c4-c132-4f6e-95bd-a602ad2fba1d">
+
+
+## Topic 12
+### Support Vector Machine
+## SVM stands for Support Vector Machine, which is a type of machine learning algorithm used for classification and regression tasks. Here’s a simple explanation:
+
+### Support Vector Machine (SVM)
+- **Purpose:** SVM is used to find the best boundary (also called a hyperplane) that separates different classes in the data. It’s mainly used for classification problems but can also be used for regression.
+
+### How It Works:
+1. **Imagine a Plot:**
+   - Suppose you have a bunch of data points on a graph, and each point belongs to one of two categories (let’s say, red circles and blue squares).
+
+2. **Finding the Best Line:**
+   - SVM tries to find the line (in 2D) or plane (in 3D) or hyperplane (in higher dimensions) that best separates the two categories. This line or hyperplane is chosen such that it is as far away as possible from the nearest data points of both categories. These nearest points are called support vectors.
+
+3. **Maximizing the Margin:**
+   - The goal of SVM is to maximize the margin, which is the distance between the hyperplane and the support vectors. A larger margin means the model is more confident in its classifications.
+
+### Why It's Useful:
+- **Accurate Classification:** SVM often performs well with clear margin of separation between classes.
+- **Effective in High Dimensions:** SVM works well even when the number of features (dimensions) is greater than the number of samples.
+- **Versatile:** It can be used for both linear and non-linear data using a trick called the "kernel trick".
+
+### The Kernel Trick:
+- **What It Is:** The kernel trick allows SVM to find a hyperplane in a higher-dimensional space without actually computing the coordinates in that space. This makes it possible to classify data that is not linearly separable in its original space.
+- **Types of Kernels:** Common kernels include linear, polynomial, and radial basis function (RBF).
+
+### Simple Example:
+- **Linear Data:** Imagine you have data that can be separated by a straight line. SVM will find the straight line that best separates the two classes.
+- **Non-linear Data:** If the data is in a circular pattern, SVM can use a kernel to transform the data into a higher dimension where a straight line can separate the classes.
+
+### Visualization:
+- **2D Example:** Think of a piece of paper with red and blue dots scattered. SVM will draw the best line to separate red dots from blue dots.
+- **3D Example:** Imagine a 3D space with points scattered inside a sphere. SVM can find a flat plane that separates different colored points, even though a simple line wouldn't work.
+
+### Benefits:
+- **Effective in Complex Spaces:** Good for high-dimensional spaces.
+- **Memory Efficient:** Uses only a subset of the training data (support vectors).
+
+### Limitations:
+- **Choosing the Right Kernel:** Requires careful choice of the kernel and parameters.
+- **Not Ideal for Large Datasets:** Can be slow with large datasets.
+
+In summary, SVM is a powerful tool for classifying data by finding the best boundary that separates different classes, especially useful when the data is complex and high-dimensional.
