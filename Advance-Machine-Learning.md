@@ -15,6 +15,7 @@
 7. [Feature Selection and Feature Extraction ](#topic-7)
 8. [Entropy, Information Gain, Gini Index and Splitting attribute ](#topic-8)
 9. [Data Normalization and Scaling Techniques ](#topic-9)
+10. [Linear Regression Assumption](#topic-10)
 ---
 
 ## Topic 0
@@ -821,3 +822,35 @@ https://youtu.be/YRCLmV4t9lI?si=SdbdqcAU-aDhXOPt
 <img width="658" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/e790d199-eb2e-4c32-ad45-654b09bf9fbf">
 <img width="724" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/27e95466-6e3a-4030-b89f-c15018758137">
 <img width="731" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/490e4f11-7881-408e-a86a-80a16c26c9bb">
+
+## Topic 10
+### Linear Regression Assumption 
+Here are the key assumptions of linear regression.
+
+### 1. **Linearity**
+- **What it means:** The relationship between the independent variable(s) (X) and the dependent variable (Y) is a straight line.
+- **Why it's important:** It ensures that the model accurately captures the trend in the data.
+- **Example:** If you plot hours studied (X) against test scores (Y), the points should roughly form a straight line.
+
+### 2. **Independence/Multi-colinearity**
+- **What it means:** The data points (observations) are independent of each other. One data point does not influence another.
+- **Why it's important:** It ensures that the model's predictions are reliable and not biased by relationships between data points.
+- **Example:** Test scores of students should not be influenced by each other.
+
+### 3. **Homoscedasticity**
+- **What it means:** The spread (variability) of the residuals (errors) should be constant across all levels of the independent variable(s).
+- **Why it's important:** It ensures that the model’s predictions are equally accurate for all values of the independent variables.
+- **Example:** The difference between actual and predicted test scores should be similar, whether a student studies for 1 hour or 10 hours.
+
+### 4. **No Perfect Multicollinearity**
+- **What it means:** The independent variables (predictors) should not be too highly correlated with each other.
+- **Why it's important:** It ensures that each predictor adds unique information to the model.
+- **Example:** If you’re predicting test scores using both hours studied and hours slept, these two predictors should not be too closely related.
+
+### 5. **Normality of Residuals**
+- **What it means:** The residuals (errors) should be roughly normally distributed.
+- **Why it's important:** It ensures that the model’s predictions and inferences are valid.
+- **Example:** If you plot the errors from your predictions, they should form a bell-shaped curve.
+
+
+
