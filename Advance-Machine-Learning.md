@@ -759,6 +759,32 @@ https://youtu.be/YRCLmV4t9lI?si=SdbdqcAU-aDhXOPt
 
 ## Topic 8
 ### Entropy, Information Gain, Gini Index and Splitting attribute
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/b4ba11b3-2fd5-4df6-a1d4-fb61364447a1)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/de143083-2f6b-4d7c-b623-6024ea63677b)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/e65a6127-3846-466e-bfe6-9124e81ab637)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/3ba9b6a0-b2fd-41ea-a4a2-4ebf4be15f35)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/05ddfed3-3f5b-48b5-afdc-e1bade516c88)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/053908e2-bf1d-47f0-ab16-eca1dffa2587)
+
+
+### Gini Index
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/7874030e-641f-4921-b5dc-31de5619a6a1)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/2762c01d-46d7-4641-8604-f64743f5ed98)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/8e5b3a70-6c0c-43a4-b6e8-230099dfc54c)
+
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/7a7c08e2-c368-4a88-9a18-1f31b420bcd8)
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/83b1390c-bfe6-402b-8d16-69148cf4b6ec)
+
+
 
 
 
