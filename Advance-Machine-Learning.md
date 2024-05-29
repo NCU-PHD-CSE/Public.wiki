@@ -17,6 +17,7 @@
 9. [Data Normalization and Scaling Techniques ](#topic-9)
 10. [Linear Regression Assumption](#topic-10)
 11. [R squared and Adjusted R Squared](#topic-11)
+12. [Support Vector Machine](#topic-12)
 
 ---
 
