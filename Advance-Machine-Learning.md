@@ -14,6 +14,7 @@
 6. [Ensemble Method ](#topic-6)
 7. [Feature Selection and Feature Extraction ](#topic-7)
 8. [Entropy, Information Gain, Gini Index and Splitting attribute ](#topic-8)
+9. [Data Normalization and Scaling Techniques ](#topic-9)
 ---
 
 ## Topic 0
@@ -754,4 +755,36 @@ https://youtu.be/YRCLmV4t9lI?si=SdbdqcAU-aDhXOPt
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/048ae488-fbdf-4ae2-a623-1e1e9053c03f)
 ![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/d068c947-fc9b-4af9-82a9-b67f5dda890b)
 
+## Topic 9
+### Data Normalization and Scaling Techniques
 
+| **Normalization Method**          | **Formula**                                       | **Description**                                                                                                      |
+|-----------------------------------|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| **Min-Max Normalization**         | \( x' = \frac{x - \min(x)}{\max(x) - \min(x)} \)  | Rescales the feature to a fixed range, usually [0, 1], by subtracting the minimum value and dividing by the range.   |
+| **Z-Score Normalization (Standardization)** | \( x' = \frac{x - \mu}{\sigma} \)                  | Rescales the data based on the mean (μ) and standard deviation (σ) to have a mean of 0 and a standard deviation of 1.|
+| **Decimal Scaling Normalization** | \( x' = \frac{x}{10^j} \)                         | Normalizes data by moving the decimal point of values, where \( j \) is the smallest integer making \( \max(|x'|) < 1 \).|
+| **Mean Normalization**            | \( x' = \frac{x - \text{mean}(x)}{\max(x) - \min(x)} \) | Adjusts values so the feature's mean is centered at 0 and the values are scaled by the feature's range.              |
+| **Unit Vector Normalization**     | \( x' = \frac{x}{||x||} \)                        | Scales the feature vector to have a unit norm, commonly used in vector space transformations.                        |
+
+### Importance of Normalization
+
+| **Benefit**                      | **Description**                                                                                                 |
+|----------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| **Improves Algorithm Performance** | Ensures data is on a comparable scale, so no single feature dominates.                                          |
+| **Speeds Up Convergence**        | Helps optimization algorithms converge faster by ensuring equal contribution from all features.                |
+| **Enhances Interpretability**    | Makes data easier to understand, especially when visualizing or comparing different datasets.                   |
+| **Prevents Numerical Instability** | Avoids issues in algorithms involving matrix operations by keeping values within a manageable range.            |
+
+### Applications
+
+| **Application**                  | **Description**                                                                                                 |
+|----------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| **Machine Learning**             | Ensures equal contribution from all features during model training.                                             |
+| **Data Visualization**           | Creates clear and meaningful visual representations of data.                                                    |
+| **Data Integration**             | Facilitates combining datasets from different sources with different units or scales.                           |
+
+
+<img width="713" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/a1cd1522-336f-412f-b14f-9935afe2056d">
+<img width="658" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/e790d199-eb2e-4c32-ad45-654b09bf9fbf">
+<img width="724" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/27e95466-6e3a-4030-b89f-c15018758137">
+<img width="731" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/490e4f11-7881-408e-a86a-80a16c26c9bb">
