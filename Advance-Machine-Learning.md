@@ -16,6 +16,8 @@
 8. [Entropy, Information Gain, Gini Index and Splitting attribute ](#topic-8)
 9. [Data Normalization and Scaling Techniques ](#topic-9)
 10. [Linear Regression Assumption](#topic-10)
+11. [R squared and Adjusted R Squared](#topic-10)
+
 ---
 
 ## Topic 0
@@ -856,3 +858,49 @@ Here are the key assumptions of linear regression.
 <img width="610" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/7a256739-8fe2-4a01-9632-fcdce9ceea31">
 <img width="580" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/5d5d8480-7f2b-4fa8-9f28-902b6663ed20">
 
+## Topic 11
+### R squared and Adjusted R Squared
+
+### R-squared
+
+1. **What is it?**
+   - R-squared (also written as R²) is a statistic that tells you how well data points fit a line or curve in regression analysis.
+
+2. **How is it interpreted?**
+   - It is expressed as a percentage.
+   - An R-squared of 100% means that the model explains all the variability of the response data around its mean.
+   - An R-squared of 0% means that the model does not explain any of the variability of the response data around its mean.
+
+3. **In simpler terms:**
+   - Think of R-squared as a measure of how close the data are to the fitted regression line.
+   - If R-squared is high, the model's predictions are close to the actual data points.
+   - If R-squared is low, the model's predictions are far from the actual data points.
+
+### Adjusted R-squared
+
+1. **What is it?**
+   - Adjusted R-squared adjusts the R-squared value for the number of predictors (independent variables) in the model.
+
+2. **Why is it important?**
+   - Adding more predictors to a model always increases R-squared, even if those predictors don't really help the model.
+   - Adjusted R-squared compensates for this by including a penalty for the number of predictors, making it more reliable for comparing models with a different number of predictors.
+
+3. **How is it interpreted?**
+   - Adjusted R-squared can be lower than R-squared because it adjusts for the number of predictors.
+   - It provides a more accurate measure of how well the model fits the data.
+
+4. **In simpler terms:**
+   - Imagine R-squared is like a report card score that gets higher the more classes you take.
+   - Adjusted R-squared is like a report card that considers how many classes you took, not just your scores.
+   - It ensures that you're not just adding more subjects (predictors) to look better without actually improving your understanding (model fit).
+
+### Key Points to Remember
+
+- **R-squared:** Tells you how well the model fits the data.
+- **Adjusted R-squared:** Tells you how well the model fits the data while adjusting for the number of predictors.
+
+By looking at both R-squared and Adjusted R-squared, you can get a better understanding of your model's performance and whether adding more predictors actually improves the model.
+
+<img width="793" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/af6d73f1-3861-452f-919f-d0e9d25b62ad">
+
+<img width="779" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/924d40c4-c132-4f6e-95bd-a602ad2fba1d">
