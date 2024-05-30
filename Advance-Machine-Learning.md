@@ -18,7 +18,7 @@
 10. [Linear Regression Assumption](#topic-10)
 11. [R squared and Adjusted R Squared](#topic-11)
 12. [Support Vector Machine](#topic-12)
-
+13. [Linear Regression](#topic-13)
 ---
 
 ## Topic 0
@@ -950,3 +950,18 @@ By looking at both R-squared and Adjusted R-squared, you can get a better unders
 - **Not Ideal for Large Datasets:** Can be slow with large datasets.
 
 In summary, SVM is a powerful tool for classifying data by finding the best boundary that separates different classes, especially useful when the data is complex and high-dimensional.
+
+
+## Topic 13
+### Linear Regression
+
+
+
+
+## Topic 14
+### Principle Component Analysis (PCA)
+
+<img width="796" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/29c0709d-9b87-4a8f-a7dd-acffae1c4632">
+<img width="724" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9237c895-6588-43d6-ac07-2ce4c539e1d5">
+<img width="723" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/850a914c-cb92-4255-ada7-431ace782c25">
+
