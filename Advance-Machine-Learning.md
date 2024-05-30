@@ -959,6 +959,12 @@ In summary, SVM is a powerful tool for classifying data by finding the best boun
 <img width="709" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/10813f7c-6a7a-472b-8730-f6eb915d2a89">
 <img width="691" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/96e95ac4-7bc2-4e7b-8816-add3a4208f16">
 
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/86997d66-4616-4384-b088-887644cbf1a4)
+
+<img width="595" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/f3ff26ba-cc06-4f3c-b7a8-99ba8350112e">
+<img width="569" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/0513571f-e831-43c9-ad08-5e0ecc1d4d74">
+
+
 
 
 
