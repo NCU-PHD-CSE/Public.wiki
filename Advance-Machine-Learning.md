@@ -964,74 +964,13 @@ In summary, SVM is a powerful tool for classifying data by finding the best boun
 <img width="595" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/f3ff26ba-cc06-4f3c-b7a8-99ba8350112e">
 <img width="569" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/0513571f-e831-43c9-ad08-5e0ecc1d4d74">
 
+<img width="710" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/a5bed960-655c-4dd8-9717-bce72768679b">
 
 
 
 
 ## Topic 14
 ### Principle Component Analysis (PCA)
-Principal Component Analysis (PCA) is a technique used in data analysis and machine learning to simplify complex datasets. It helps by reducing the number of variables while retaining the essential information. Here's an easy-to-understand explanation:
-
-### What is PCA?
-
-Imagine you have a dataset with many features (variables). Sometimes, it's hard to analyze or visualize this data because of its complexity. PCA helps by transforming the data into a new set of variables called "principal components." These components are fewer in number than the original features but still capture most of the important information.
-
-### How PCA Works:
-
-1. **Identify the Variability**: PCA looks for the directions (or components) in which the data varies the most. These directions are the principal components.
-  
-2. **Rank the Components**: The first principal component captures the most variance (information) in the data. The second component captures the next most variance, and so on. Each subsequent component is orthogonal (at a right angle) to the previous ones, ensuring they are independent of each other.
-
-3. **Transform the Data**: The original data is projected onto these principal components, creating a new dataset with fewer dimensions.
-
-### Steps in PCA:
-
-1. **Standardize the Data**: Ensure each feature has a mean of 0 and a standard deviation of 1.
-2. **Compute Covariance Matrix**: Calculate the covariance matrix to understand how the variables relate to each other.
-3. **Eigen Decomposition**: Find the eigenvalues and eigenvectors of the covariance matrix. The eigenvectors are the principal components, and the eigenvalues indicate the amount of variance each component captures.
-4. **Select Principal Components**: Choose the top principal components that capture most of the variance.
-5. **Transform Data**: Project the original data onto these principal components to get a reduced dataset.
-
-### Why Use PCA?
-
-- **Dimensionality Reduction**: Reduces the number of variables, making data easier to work with.
-- **Noise Reduction**: Eliminates noise by focusing on the main features of the data.
-- **Visualization**: Helps visualize high-dimensional data in 2D or 3D plots.
-- **Improves Performance**: Speeds up and improves the performance of machine learning algorithms.
-
-### Example:
-
-Principal Component Analysis (PCA) is a technique used in data analysis and machine learning to simplify complex datasets. It helps by reducing the number of variables while retaining the essential information. Here's an easy-to-understand explanation:
-
-### What is PCA?
-
-Imagine you have a dataset with many features (variables). Sometimes, it's hard to analyze or visualize this data because of its complexity. PCA helps by transforming the data into a new set of variables called "principal components." These components are fewer in number than the original features but still capture most of the important information.
-
-### How PCA Works:
-
-1. **Identify the Variability**: PCA looks for the directions (or components) in which the data varies the most. These directions are the principal components.
-  
-2. **Rank the Components**: The first principal component captures the most variance (information) in the data. The second component captures the next most variance, and so on. Each subsequent component is orthogonal (at a right angle) to the previous ones, ensuring they are independent of each other.
-
-3. **Transform the Data**: The original data is projected onto these principal components, creating a new dataset with fewer dimensions.
-
-### Steps in PCA:
-
-1. **Standardize the Data**: Ensure each feature has a mean of 0 and a standard deviation of 1.
-2. **Compute Covariance Matrix**: Calculate the covariance matrix to understand how the variables relate to each other.
-3. **Eigen Decomposition**: Find the eigenvalues and eigenvectors of the covariance matrix. The eigenvectors are the principal components, and the eigenvalues indicate the amount of variance each component captures.
-4. **Select Principal Components**: Choose the top principal components that capture most of the variance.
-5. **Transform Data**: Project the original data onto these principal components to get a reduced dataset.
-
-### Why Use PCA?
-
-- **Dimensionality Reduction**: Reduces the number of variables, making data easier to work with.
-- **Noise Reduction**: Eliminates noise by focusing on the main features of the data.
-- **Visualization**: Helps visualize high-dimensional data in 2D or 3D plots.
-- **Improves Performance**: Speeds up and improves the performance of machine learning algorithms.
-
-### Example:
-
 Principal Component Analysis (PCA) is a technique used in data analysis and machine learning to simplify complex datasets. It helps by reducing the number of variables while retaining the essential information. Here's an easy-to-understand explanation:
 
 ### What is PCA?
