@@ -19,6 +19,7 @@
 11. [R squared and Adjusted R Squared](#topic-11)
 12. [Support Vector Machine](#topic-12)
 13. [Linear Regression](#topic-13)
+14. [Principle Component Analysis(PCA)](#topic-14)
 ---
 
 ## Topic 0
@@ -955,13 +956,139 @@ In summary, SVM is a powerful tool for classifying data by finding the best boun
 ## Topic 13
 ### Linear Regression
 
+<img width="709" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/10813f7c-6a7a-472b-8730-f6eb915d2a89">
+<img width="691" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/96e95ac4-7bc2-4e7b-8816-add3a4208f16">
+
 
 
 
 ## Topic 14
 ### Principle Component Analysis (PCA)
+Principal Component Analysis (PCA) is a technique used in data analysis and machine learning to simplify complex datasets. It helps by reducing the number of variables while retaining the essential information. Here's an easy-to-understand explanation:
+
+### What is PCA?
+
+Imagine you have a dataset with many features (variables). Sometimes, it's hard to analyze or visualize this data because of its complexity. PCA helps by transforming the data into a new set of variables called "principal components." These components are fewer in number than the original features but still capture most of the important information.
+
+### How PCA Works:
+
+1. **Identify the Variability**: PCA looks for the directions (or components) in which the data varies the most. These directions are the principal components.
+  
+2. **Rank the Components**: The first principal component captures the most variance (information) in the data. The second component captures the next most variance, and so on. Each subsequent component is orthogonal (at a right angle) to the previous ones, ensuring they are independent of each other.
+
+3. **Transform the Data**: The original data is projected onto these principal components, creating a new dataset with fewer dimensions.
+
+### Steps in PCA:
+
+1. **Standardize the Data**: Ensure each feature has a mean of 0 and a standard deviation of 1.
+2. **Compute Covariance Matrix**: Calculate the covariance matrix to understand how the variables relate to each other.
+3. **Eigen Decomposition**: Find the eigenvalues and eigenvectors of the covariance matrix. The eigenvectors are the principal components, and the eigenvalues indicate the amount of variance each component captures.
+4. **Select Principal Components**: Choose the top principal components that capture most of the variance.
+5. **Transform Data**: Project the original data onto these principal components to get a reduced dataset.
+
+### Why Use PCA?
+
+- **Dimensionality Reduction**: Reduces the number of variables, making data easier to work with.
+- **Noise Reduction**: Eliminates noise by focusing on the main features of the data.
+- **Visualization**: Helps visualize high-dimensional data in 2D or 3D plots.
+- **Improves Performance**: Speeds up and improves the performance of machine learning algorithms.
+
+### Example:
+
+Principal Component Analysis (PCA) is a technique used in data analysis and machine learning to simplify complex datasets. It helps by reducing the number of variables while retaining the essential information. Here's an easy-to-understand explanation:
+
+### What is PCA?
+
+Imagine you have a dataset with many features (variables). Sometimes, it's hard to analyze or visualize this data because of its complexity. PCA helps by transforming the data into a new set of variables called "principal components." These components are fewer in number than the original features but still capture most of the important information.
+
+### How PCA Works:
+
+1. **Identify the Variability**: PCA looks for the directions (or components) in which the data varies the most. These directions are the principal components.
+  
+2. **Rank the Components**: The first principal component captures the most variance (information) in the data. The second component captures the next most variance, and so on. Each subsequent component is orthogonal (at a right angle) to the previous ones, ensuring they are independent of each other.
+
+3. **Transform the Data**: The original data is projected onto these principal components, creating a new dataset with fewer dimensions.
+
+### Steps in PCA:
+
+1. **Standardize the Data**: Ensure each feature has a mean of 0 and a standard deviation of 1.
+2. **Compute Covariance Matrix**: Calculate the covariance matrix to understand how the variables relate to each other.
+3. **Eigen Decomposition**: Find the eigenvalues and eigenvectors of the covariance matrix. The eigenvectors are the principal components, and the eigenvalues indicate the amount of variance each component captures.
+4. **Select Principal Components**: Choose the top principal components that capture most of the variance.
+5. **Transform Data**: Project the original data onto these principal components to get a reduced dataset.
+
+### Why Use PCA?
+
+- **Dimensionality Reduction**: Reduces the number of variables, making data easier to work with.
+- **Noise Reduction**: Eliminates noise by focusing on the main features of the data.
+- **Visualization**: Helps visualize high-dimensional data in 2D or 3D plots.
+- **Improves Performance**: Speeds up and improves the performance of machine learning algorithms.
+
+### Example:
+
+Principal Component Analysis (PCA) is a technique used in data analysis and machine learning to simplify complex datasets. It helps by reducing the number of variables while retaining the essential information. Here's an easy-to-understand explanation:
+
+### What is PCA?
+
+Imagine you have a dataset with many features (variables). Sometimes, it's hard to analyze or visualize this data because of its complexity. PCA helps by transforming the data into a new set of variables called "principal components." These components are fewer in number than the original features but still capture most of the important information.
+
+### How PCA Works:
+
+1. **Identify the Variability**: PCA looks for the directions (or components) in which the data varies the most. These directions are the principal components.
+  
+2. **Rank the Components**: The first principal component captures the most variance (information) in the data. The second component captures the next most variance, and so on. Each subsequent component is orthogonal (at a right angle) to the previous ones, ensuring they are independent of each other.
+
+3. **Transform the Data**: The original data is projected onto these principal components, creating a new dataset with fewer dimensions.
+
+### Steps in PCA:
+
+1. **Standardize the Data**: Ensure each feature has a mean of 0 and a standard deviation of 1.
+2. **Compute Covariance Matrix**: Calculate the covariance matrix to understand how the variables relate to each other.
+3. **Eigen Decomposition**: Find the eigenvalues and eigenvectors of the covariance matrix. The eigenvectors are the principal components, and the eigenvalues indicate the amount of variance each component captures.
+4. **Select Principal Components**: Choose the top principal components that capture most of the variance.
+5. **Transform Data**: Project the original data onto these principal components to get a reduced dataset.
+
+### Why Use PCA?
+
+- **Dimensionality Reduction**: Reduces the number of variables, making data easier to work with.
+- **Noise Reduction**: Eliminates noise by focusing on the main features of the data.
+- **Visualization**: Helps visualize high-dimensional data in 2D or 3D plots.
+- **Improves Performance**: Speeds up and improves the performance of machine learning algorithms.
+
+### Example:
+
+Imagine you have a dataset with measurements of various flower species, including petal length, petal width, sepal length, and sepal width. Using PCA, you can reduce these four features to two principal components that capture most of the variation in the data. This makes it easier to visualize and analyze the relationships between different flower species.
+
+In summary, PCA simplifies complex datasets by reducing the number of variables while preserving the most important information, making data analysis more manageable and insightful.
+
+
 
 <img width="796" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/29c0709d-9b87-4a8f-a7dd-acffae1c4632">
 <img width="724" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/9237c895-6588-43d6-ac07-2ce4c539e1d5">
 <img width="723" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/850a914c-cb92-4255-ada7-431ace782c25">
+
+
+![image](https://github.com/NCU-PHD-CSE/Public/assets/13232792/1f864fc6-2bde-434e-9b1d-705d411c2d94)
+
+
+<img width="725" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/de51b84f-4bdf-4df3-a476-c3c3982cff74">
+<img width="723" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/3a8aeb77-d04c-47b7-8fec-c4731c13e996">
+<img width="686" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/3a43e2b9-f522-4c9f-bf6a-a73cd5a073d3">
+<img width="676" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/ee0763f3-44a1-40dd-9727-e7bd5b95f2e9">
+<img width="763" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/e01b766c-ebe9-464b-83a0-c36ebef7286f">
+<img width="642" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/e934b1e1-c517-41fc-a338-7b9a1431ec55">
+<img width="669" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/376f95e4-f0a5-4523-a098-bc97ce7c0ca7">
+<img width="639" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/b9871481-dee2-4aab-940d-3caff5747fbb">
+<img width="639" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/144c625a-d876-439f-9e94-e5e7a14bdfd2">
+
+<img width="662" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/74c3adab-ee14-4e5a-8449-b472a27b7325">
+<img width="675" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/32f2ff81-0911-49ff-8468-eece0e99c7f8">
+<img width="608" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/47ecea16-0d57-4521-a3a9-c191f8f07618">
+<img width="665" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/aba3c5d0-1512-4d68-914b-55c645ae2bb2">
+<img width="662" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/1588292c-6dd1-455c-91ba-3d3154ab8f8e">
+<img width="669" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/5be061e8-8422-4c91-9a54-74864ef67201">
+<img width="654" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/b1e900fa-261a-4e76-ba7e-8bab112c2fea">
+<img width="662" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/a1845509-3f4a-494a-827e-2aa0f5c8979b">
+<img width="659" alt="image" src="https://github.com/NCU-PHD-CSE/Public/assets/13232792/f50e23f1-45de-471e-93c4-abb8ff47bffc">
+
 
