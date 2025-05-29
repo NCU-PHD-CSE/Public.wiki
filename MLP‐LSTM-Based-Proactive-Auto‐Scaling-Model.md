@@ -25,7 +25,7 @@ The authors combined two types of deep learning models into a single architectur
 - Good at processing **non-sequential** data (e.g., CPU vs. memory relationships).
 - In this model, MLP processes the resource usage features to extract meaningful signals.
 
-### 🔹 LSTM (Long Short-Term Memory)
+### LSTM (Long Short-Term Memory)
 - A type of Recurrent Neural Network (RNN) designed to handle **sequential or time-series data**.
 - LSTM can remember past inputs and detect patterns that evolve over time (e.g., daily traffic patterns).
 - In this model, LSTM handles **temporal dependencies** in the resource usage data.
@@ -65,7 +65,7 @@ The authors combined two types of deep learning models into a single architectur
 
 ---
 
-## 🧪 Learning Phases
+## Learning Phases
 
 ### Offline Phase
 - Model is trained using **historical data** from monitoring tools like **Prometheus** and **Grafana**.
